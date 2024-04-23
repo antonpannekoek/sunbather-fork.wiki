@@ -19,7 +19,7 @@ If you have trouble installing _Cloudy_, we refer to the download instructions l
 	export SUNBATHER_PROJECT_PATH="/full/path/to/project/folder/"
 	```
 4. Copy the */sunbather/planets.txt* file to your project folder.
-5. Test your _sunbather_ installation: copy the stellar spectra from _/sunbather/stellar_SEDs/eps_Eri_binned.spec_ to _$CLOUDY_PATH/data/SED/_ and then run _/sunbather/tests/test.py_, which should print "Success". If the test fails, feel free to open an issue or contact d.c.linssen@uva.nl with your error.
+5. Test your _sunbather_ installation: copy the stellar spectra from _/sunbather/stellar_SEDs/_ to _$CLOUDY_PATH/data/SED/_ and then run _/sunbather/tests/test.py_, which should print "Success". If the test fails, feel free to open an issue or contact d.c.linssen@uva.nl with your error.
 
 # Getting started
 
